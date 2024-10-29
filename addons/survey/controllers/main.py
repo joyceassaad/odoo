@@ -212,6 +212,7 @@ class Survey(http.Controller):
          * a token linked to an answer or generate a new token if access is allowed;
         """
         # Get the current answer token from cookie
+        import pdb; pdb.set_trace()
         answer_from_cookie = False
         if not answer_token:
             answer_token = request.cookies.get('survey_%s' % survey_token)
